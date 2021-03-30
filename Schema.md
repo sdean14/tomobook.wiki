@@ -33,7 +33,9 @@
 * `author_id` references users
 * index on `author_id`
 
+
 ***
+**Bonus**
 ## **`likes`**
 
 | **column name** | **data type** |            **details**           |
