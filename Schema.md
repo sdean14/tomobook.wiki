@@ -4,7 +4,7 @@
 ***
 
 
-## `**users**`
+## **`users`**
 |   **column name**  | **data type** |         **details**        |
 |:---------------:|:---------:|:-------------------------:|
 |        `id`       |  integer  |   not null, primary key   |
@@ -20,7 +20,7 @@
 * index on `session_token, unique: true`
 
 ***
-## `**posts**`
+## **`posts`**
 
 | **column name** | **data type** |            **details**          |
 |:-----------:|:---------:|:------------------------------:|
@@ -34,7 +34,7 @@
 * index on `author_id`
 
 ***
-## `**likes**`
+## **`likes`**
 
 | **column name** | **data type** |            **details**           |
 |:-----------:|:---------:|:------------------------------:|
