@@ -4,18 +4,20 @@
     posts: {
       1: {
         id: 1,
-        body: "i like blueberries",
+        body: "im the fluffiest bunny",
         authorId: 11,
+        imgUrl: "https://i.pinimg.com/originals/bc/f9/bc/bcf9bcd17c1acf89f12eb18a97c58200.jpg"
       },
       2: {
         id: 2,
-        body: "i want to eat potatoes",
+        body: "i want to eat yakiniku",
         authorId: 25,
       },
       3: {
         id: 3,
         body: "i eat a lot of fruit",
         authorId: 11,
+        imgUrl: "https://lh3.googleusercontent.com/proxy/- 01egRcnQxVv_tRP6YyzmX8gi1cKJ0O40pYREkjnr4VY8gErC7Ekz6zvp9q5klEwozoOBncwsy42HR1a8HzlG0Yd_jI9Ls07w"
       }
     },
     users: {
