@@ -20,6 +20,20 @@
         imgUrl: "https://lh3.googleusercontent.com/proxy/- 01egRcnQxVv_tRP6YyzmX8gi1cKJ0O40pYREkjnr4VY8gErC7Ekz6zvp9q5klEwozoOBncwsy42HR1a8HzlG0Yd_jI9Ls07w"
       }
     },
+    comments: {
+      1: {
+        id: 1,
+        body: "so fluffy!!",
+        postId: 1,
+        commenterId: 2,
+      },
+      2: {
+        id: 2,
+       body: "im so hungry!!",
+        postId: 2,
+        commenterId: 1,
+      },
+    },
     users: {
       11: {
         id: 11,
