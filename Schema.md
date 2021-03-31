@@ -35,6 +35,19 @@
 * `author_id` references users
 * index on `author_id`
 
+***
+## **`comments`**
+|  column name | data type |             details            |
+|:------------:|:---------:|:------------------------------:|
+|      id      |  integer  |      not null, primary key     |
+|     body     |   string  |            not null            |
+|    post_id   |  integer  | not null, indexed, foreign key |
+| commenter_id |  integer  | not null, indexed, foreign key |
+|  created_at  |  datetime |            not null            |
+|  updated_at  |  datetime |            not null            |
+
+* `commenter_id` references users
+* index on `post_id, commenter_id`
 
 ***
 **Bonus**
