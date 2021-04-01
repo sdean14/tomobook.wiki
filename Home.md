@@ -5,3 +5,4 @@ Welcome to the bananaTime wiki!
 * [MVP list]( https://github.com/sdean14/bananaTime/wiki/MVP-List)
 * [Schema](https://github.com/sdean14/bananaTime/wiki/Schema)
 * [Sample state](https://github.com/sdean14/bananaTime/wiki/Sample-state)
+* [Frontend Routes](https://github.com/sdean14/bananaTime/wiki/Frontend-Routes)
