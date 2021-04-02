@@ -27,7 +27,7 @@
 | **column name** | **data type** |            **details**          |
 |:-----------:|:---------:|:------------------------------:|
 |      `id`     |  integer  |      not null, primary key     |
-|     `body`    |   string  |            not null            |
+|     `body`    |   text  |            not null            |
 |  `auther_id`  |  integer  | not null, indexed, foreign key |
 |  `created_at` |  datetime |            not null            |
 |  `updated_at` |  datetime |            not null            |
@@ -40,7 +40,7 @@
 |  column name | data type |             details            |
 |:------------:|:---------:|:------------------------------:|
 |      id      |  integer  |      not null, primary key     |
-|     body     |   string  |            not null            |
+|     body     |   text  |            not null            |
 |    post_id   |  integer  | not null, indexed, foreign key |
 | commenter_id |  integer  | not null, indexed, foreign key |
 |  created_at  |  datetime |            not null            |
