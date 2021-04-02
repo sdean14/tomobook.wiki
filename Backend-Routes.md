@@ -14,8 +14,7 @@
 * `POST /api/posts` - creates a post
 * `PATCH /api/posts/:id` - edit a post
 * `DELETE /api/posts/:id` - remove a post
-## **`likes`**
-* POST /api/likes - like a chirp
-* DELETE /api/likes/:id - unlike a chirp
-
-Note: likes does not include a `GET` route because we will have these routes render the `api/posts/show.json.jbuilder` view. See Sample State.
+## **`comments`**
+* `POST /api/comments` - creates a comment
+* `PATCH /api/comments/:id` - edit a comment
+* `DELETE /api/comments/:id` - remove a comment
