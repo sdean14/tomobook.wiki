@@ -14,7 +14,7 @@
       * `PostIndexItem`
 * `/posts/new`
    * `PostForm`
-* `/posts/:PostpId`
+* `/posts/:postpId`
    * `PostShow`
 * `/posts/:postId/edit`
    * `PostForm`
