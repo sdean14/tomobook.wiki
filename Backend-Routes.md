@@ -23,5 +23,6 @@
 * `DELETE /api/comments/:id` - remove a comment
 
 ## **`friendship`**
-* `GET /api/friends` - returns friends
+* `GET /api/friends` - returns a list of friends
+* `GET /api/friends/:id` - return a friend's profile page
 * `DELETE /api/friends/:id` - remove a friend
