@@ -38,12 +38,14 @@
       11: {
         id: 11,
         username: "watson_dean",
-        email: "watson@email.dog"       
+        email: "watson@email.dog",
+        birthday: 7/17/2012
       },
       25: {
         id: 25,
         username: "Shane_dean",
-        email: "shanethedog@email.dog"
+        email: "shanethedog@email.dog",
+        birthday: 4/5/2010
        
       }
     },
