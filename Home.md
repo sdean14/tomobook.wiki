@@ -1,7 +1,7 @@
 Welcome to the bananaTime wiki!
 
 ### Tomobook Design Documents
-[Tomobook live](https://tomobook.herokuapp.com/#/)
+[Tomobook live](https://tomobook.herokuapp.com/#/login)
 
 * [MVP list]( https://github.com/sdean14/bananaTime/wiki/MVP-List)
 * [Schema](https://github.com/sdean14/bananaTime/wiki/Schema)
