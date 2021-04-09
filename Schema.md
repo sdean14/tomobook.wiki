@@ -55,7 +55,7 @@
 |:------------:|:---------:|:------------------------------:|
 |      id      |  integer  |      not null, primary key     |
 | requester_id |  integer  | not null, indexed, foreign key |
-| requestee_id |  integer  | not null, indexed, foreign key |
+| requested_id |  integer  | not null, indexed, foreign key |
 |  created_at  |  datetime |            not null            |
 |  updated_at  |  datetime |            not null            |
 
